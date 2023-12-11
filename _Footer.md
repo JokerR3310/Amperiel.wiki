@@ -1,1 +1,1 @@
-123
+[<<< Главное меню](https://github.com/JokerR3310/Amperiel/wiki)
