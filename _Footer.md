@@ -1,1 +1,1 @@
-[<<< Главное меню](https://github.com/JokerR3310/Amperiel/wiki)
+[<<< Главное меню - Home](https://github.com/JokerR3310/Amperiel/wiki)
